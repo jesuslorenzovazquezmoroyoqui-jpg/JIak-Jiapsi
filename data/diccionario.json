@@ -1,0 +1,124 @@
+[
+  {
+    "yaqui": "Lios em chania",
+    "espanol": "Hola",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Lios em chiokoe utte'esia",
+    "espanol":"Muchas gracias",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"¿Jaisa eme'e?",
+    "espanol":"¿Cómo están ustedes?",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Tu'isi ne weye",
+    "espanol":"Estoy bien",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+   { "yaqui": "¿Jaisa empo?",
+    "espanol":"¿Cómo estás?",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Tu'isi ne weye, chiokoe",
+    "espanol":"Estoy bien, gracias",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Ka tu'isi ne weye",
+    "espanol":"No me siento bien",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Tu'isi em yepsak",
+    "espanol":"Bienvenido",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Tu'isi eme'e yepsak",
+    "espanol":"Bienvenidos",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Chiokoe utte'esia",
+    "espanol":"Muchas gracias",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Chiokoe",
+    "espanol":"Gracias",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Kaabe intok",
+    "espanol":"De nada",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Tu'ik empo a'a",
+    "espanol":"Por favor",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Jewi",
+    "espanol":"Sí",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"E'e",
+    "espanol":"No",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Ne a'a suale",
+    "espanol":"Estoy de acuerdo",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Ka ne a'a suale",
+    "espanol":"No lo creo",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Kaita",
+    "espanol":"No hay nada",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Lios em chaniavu",
+    "espanol":"Adiós",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Tu'isi katne",
+    "espanol":"Que te vaya bien",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Chukula te bitne",
+    "espanol":"Nos vemos luego",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui":"Yooko te bitne",
+    "espanol":"Nos vemos mañana",
+    "categoria":"Saludos, Despedidas y Cortesía"
+  },
+
+
+
+  {
+    "espanol": "Mundo del monte",
+    "yaqui": "Huya Ania",
+    "categoria": "Naturaleza"
+  },
+  {
+    "espanol": "Arbol",
+    "yaqui": "Huya",
+    "categoria": "Naturaleza"
+  }
+]
