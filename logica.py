@@ -23,6 +23,7 @@ def normalizar_texto(texto):
 def buscar_traduccion(diccionario, texto_usuario):
     limpiar_texto_usuario = normalizar_texto(texto_usuario)
     resultados = []
+
     for entrada in diccionario:
         if limpiar_texto_usuario == normalizar_texto(entrada.get("yaqui")):
             resultados.append(entrada)
@@ -33,6 +34,7 @@ def buscar_traduccion(diccionario, texto_usuario):
 def buscar_sugerencias(diccionario, texto_usuario, n=3, cutoff=0.6):
     limpiar_texto_usuario = normalizar_texto(texto_usuario)
     mapa = {}
+
     for entrada in diccionario:
         mapa[normalizar_texto(entrada.get("yaqui"))] = entrada.get("yaqui")
         mapa[normalizar_texto(entrada.get("espanol"))] = entrada.get("espanol")
@@ -42,6 +44,7 @@ def buscar_sugerencias(diccionario, texto_usuario, n=3, cutoff=0.6):
 
 def buscar_palabra(diccionario, texto_usuario):
     resultados = buscar_traduccion(diccionario, texto_usuario)
+
     if resultados:
         return {"encontrado": True, "resultados": resultados, "sugerencias": []}
     else:
@@ -50,6 +53,7 @@ def buscar_palabra(diccionario, texto_usuario):
 
 def listar_categorias(diccionario):
     categorias = set()
+    
     for entrada in diccionario:
         categorias.add(entrada.get("categoria", "Sin categoría"))
     return sorted(categorias)
