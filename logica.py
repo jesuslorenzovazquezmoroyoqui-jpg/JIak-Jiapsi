@@ -3,21 +3,21 @@ import json
 import os
 import unicodedata
 
-
+# Estandariza el texto quitando mayúsculas, acentos, signos de puntuación y espacios extra
 def normalizar_texto(texto):
     if not isinstance(texto, str):
         return ""
     texto = texto.lower().strip()
-    texto = texto.replace("’", "'").replace("‘", "'")
-    texto = "".join(
+    
+    texto = " ".join(
         c for c in unicodedata.normalize("NFD", texto)
         if unicodedata.category(c) != "Mn"
     )
-    for signo in (",", ".", "¿", "?", "¡", "!"):
+    for signo in (",", ".", "¿", "?", "¡", "!", "'", "’"):
         texto = texto.replace(signo, "")
     return " ".join(texto.split())
 
-
+# Carga el diccionario desde ek archivo JSON, valida sus campos obligatorios y detecta duplicados
 def cargar_datos(ruta="data/diccionario.json"):
     ruta_real = ruta
     if not os.path.exists(ruta_real):
@@ -62,7 +62,7 @@ def cargar_datos(ruta="data/diccionario.json"):
 
     return validos
 
-
+# Busca una coincidencia exacta en el idioma de origen y devuelve su traducción al idioma destino.
 def traducir(diccionario, texto, de="espanol", a="yaqui"):
     limpio = normalizar_texto(texto)
     if not limpio:
@@ -73,7 +73,7 @@ def traducir(diccionario, texto, de="espanol", a="yaqui"):
             return entrada.get(a, "")
     return None
 
-
+# Busca coincidencias parciales en ambos idiomas o sugiere palabras similares si no hay resultados.
 def buscar_palabra(diccionario, texto):
     limpio = normalizar_texto(texto)
     if not limpio:
@@ -95,7 +95,7 @@ def buscar_palabra(diccionario, texto):
 
     return {"encontrado": False, "resultados": [], "sugerencias": sugerencias}
 
-
+# Obtiene y devuelve una lista ordenada alfabéticamente con todas las categorías únicas del diccionario.
 def listar_categorias(diccionario):
     categorias = {entrada["categoria"].strip() for entrada in diccionario if entrada.get("categoria")}
     return sorted(categorias)

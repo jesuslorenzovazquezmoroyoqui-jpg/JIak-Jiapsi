@@ -29,9 +29,6 @@ def main(page: ft.Page):
     clipboard = ft.Clipboard()
     page.services.append(clipboard)
 
-    # ==========================================
-    # 1. VISTA: TRADUCTOR (DOBLE CAJA EN VIVO)
-    # ==========================================
     estado_traductor = {"de": "espanol", "a": "yaqui"}
 
     etiqueta_origen = ft.Text("Español:", size=14, weight=ft.FontWeight.BOLD, color="#E6DDD5")
@@ -209,9 +206,6 @@ def main(page: ft.Page):
         ),
     )
 
-    # ==========================================
-    # 2. VISTA: GLOSARIO COMPLETO
-    # ==========================================
     campo_glosario = ft.TextField(
         label="Buscar en el glosario",
         expand=True,
@@ -368,9 +362,7 @@ def main(page: ft.Page):
         ],
     )
 
-    # ==========================================
-    # 3. BARRA LATERAL Y NAVEGACIÓN
-    # ==========================================
+    #BARRA LATERAL Y NAVEGACIÓN
     botones_menu = []
 
     def marcar_activo(boton_seleccionado):

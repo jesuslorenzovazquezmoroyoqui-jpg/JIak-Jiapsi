@@ -5,120 +5,1643 @@
     "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
+    "yaqui": "Lios enchim ania",
+    "espanol": "Hola a todos",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
     "yaqui": "Lios em chiokoe utte'esia",
-    "espanol":"Muchas gracias",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "espanol": "Muchas gracias",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"¿Jaisa eme'e?",
-    "espanol":"¿Cómo están ustedes?",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Lios em chiokoe",
+    "espanol": "Gracias (expresión tradicional completa)",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Tu'isi ne weye",
-    "espanol":"Estoy bien",
-    "categoria":"Saludos, Despedidas y Cortesía"
-  },
-   { "yaqui": "¿Jaisa empo?",
-    "espanol":"¿Cómo estás?",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Chiokoe utte'esia",
+    "espanol": "Muchas gracias (forma corta)",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Tu'isi ne weye, chiokoe",
-    "espanol":"Estoy bien, gracias",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Chiokoe",
+    "espanol": "Gracias",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Ka tu'isi ne weye",
-    "espanol":"No me siento bien",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "¿Jaisa empo?",
+    "espanol": "¿Cómo estás?",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Tu'isi em yepsak",
-    "espanol":"Bienvenido",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "¿Jaisa eme'e?",
+    "espanol": "¿Cómo están ustedes?",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Tu'isi eme'e yepsak",
-    "espanol":"Bienvenidos",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "¿Jaisa empo jiapsa?",
+    "espanol": "¿Cómo has estado?",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Chiokoe utte'esia",
-    "espanol":"Muchas gracias",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Tu'isi ne weye",
+    "espanol": "Estoy bien",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Chiokoe",
-    "espanol":"Gracias",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Tu'isi ne jiapsa",
+    "espanol": "Me encuentro bien",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Kaabe intok",
-    "espanol":"De nada",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Ket ne tu'i",
+    "espanol": "Yo también estoy bien",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Tu'ik empo a'a",
-    "espanol":"Por favor",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Tu'isi ne weye, chiokoe",
+    "espanol": "Estoy bien, gracias",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Jewi",
-    "espanol":"Sí",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Kaa tu'isi ne weye",
+    "espanol": "No me siento bien",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"E'e",
-    "espanol":"No",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Tu'isi em yepsak",
+    "espanol": "Bienvenido",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Ne a'a suale",
-    "espanol":"Estoy de acuerdo",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Tu'isi eme'e yepsak",
+    "espanol": "Bienvenidos",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Ka ne a'a suale",
-    "espanol":"No lo creo",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Kaabe intok",
+    "espanol": "De nada",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Kaita",
-    "espanol":"No hay nada",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Tu'ik empo a'a",
+    "espanol": "Por favor",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Lios em chaniavu",
-    "espanol":"Adiós",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Jewi",
+    "espanol": "Sí",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Tu'isi katne",
-    "espanol":"Que te vaya bien",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "E'e",
+    "espanol": "No",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Chukula te bitne",
-    "espanol":"Nos vemos luego",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Ne a'a suale",
+    "espanol": "Estoy de acuerdo",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
   {
-    "yaqui":"Yooko te bitne",
-    "espanol":"Nos vemos mañana",
-    "categoria":"Saludos, Despedidas y Cortesía"
+    "yaqui": "Kaa ne a'a suale",
+    "espanol": "No lo creo",
+    "categoria": "Saludos, Despedidas y Cortesía"
   },
-
-
-
   {
-    "espanol": "Mundo del monte",
+    "yaqui": "Kaita",
+    "espanol": "No hay nada",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Tu'i tukaaria",
+    "espanol": "Buenas noches",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Lios em chaniavu",
+    "espanol": "Adiós",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Tu'isi katne",
+    "espanol": "Que te vaya bien",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Chukula te bitne",
+    "espanol": "Nos vemos luego",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Te bittune",
+    "espanol": "Nos vemos",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Yooko te bitne",
+    "espanol": "Nos vemos mañana",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Yooko te bittune",
+    "espanol": "Hasta mañana",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "A'abo kibake",
+    "espanol": "Pasa / Entra acá",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "A'abo weye",
+    "espanol": "Ven acá",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Yeste",
+    "espanol": "Siéntate",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Inepo enchi aniane",
+    "espanol": "Te voy a ayudar",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "Ne ania",
+    "espanol": "Ayúdame",
+    "categoria": "Saludos, Despedidas y Cortesía"
+  },
+  {
+    "yaqui": "¿Jaisa empo tewa?",
+    "espanol": "¿Cómo te llamas?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo ... ti tewa",
+    "espanol": "Yo me llamo...",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jitasa empo joa?",
+    "espanol": "¿Qué haces?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jitasa?",
+    "espanol": "¿Qué?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jabesa?",
+    "espanol": "¿Quién?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jaisaka?",
+    "espanol": "¿Por qué?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jatuko?",
+    "espanol": "¿Cuándo?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jakia?",
+    "espanol": "¿Cuánto?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo kaa a'a ju'uneiyaa",
+    "espanol": "No lo sé",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo a'a ju'uneiyaa",
+    "espanol": "Lo sé",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "¿Jiak noki empo noka?",
+    "espanol": "¿Hablas yaqui?",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo ili jiak noki noka",
+    "espanol": "Hablo un poco de yaqui",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Chubala bo'obicha",
+    "espanol": "Espera un momento",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo tu'isi allea",
+    "espanol": "Estoy muy contento",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo tebae",
+    "espanol": "Tengo hambre",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo ba'amuke",
+    "espanol": "Tengo sed",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo kotpe",
+    "espanol": "Tengo sueño",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo lotte",
+    "espanol": "Estoy cansado",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Seebe",
+    "espanol": "Frío",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Suka",
+    "espanol": "Hace calor",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Lutu'uria",
+    "espanol": "Es verdad",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Tu'i",
+    "espanol": "Bueno",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Kaa tu'i",
+    "espanol": "Malo",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Inepo enchi eria",
+    "espanol": "Te quiero",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Ne enchi nake",
+    "espanol": "Te amo",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Kaa majae",
+    "espanol": "No tengas miedo",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Kaa emo omte",
+    "espanol": "No te enojes",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Iani",
+    "espanol": "Hoy",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Tukaa",
+    "espanol": "Ayer",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Yooko",
+    "espanol": "Mañana",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Ketun",
+    "espanol": "Todavía",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Ketchia",
+    "espanol": "También",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Bweituk",
+    "espanol": "Porque",
+    "categoria": "Frases Coloquiales del Día a Día"
+  },
+  {
+    "yaqui": "Eskuela",
+    "espanol": "Escuela",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Majtame",
+    "espanol": "Maestro",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Majta",
+    "espanol": "Enseñar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Emo majta",
+    "espanol": "Aprender",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Ji'ojte",
+    "espanol": "Escribir",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Ji'ojtei",
+    "espanol": "Libro / Papel / Escrito",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Ji'ojtei bicha",
+    "espanol": "Leer",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Nattemae",
+    "espanol": "Preguntar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Yoopna",
+    "espanol": "Contestar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Ju'uneiyaa",
+    "espanol": "Saber",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Ju'unea",
+    "espanol": "Conocer",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Waate",
+    "espanol": "Recordar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Kopta",
+    "espanol": "Olvidar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Ea",
+    "espanol": "Pensar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Noki",
+    "espanol": "Palabra / Idioma",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Jiak noki",
+    "espanol": "Lengua yaqui",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Yori noki",
+    "espanol": "Idioma español",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Etejoi",
+    "espanol": "Cuento / Historia",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Etejo",
+    "espanol": "Platicar",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Meesa",
+    "espanol": "Mesa",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Inepo a'a chupak",
+    "espanol": "Ya lo terminé",
+    "categoria": "Escuela"
+  },
+  {
+    "yaqui": "Tekipanoa",
+    "espanol": "Trabajar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Tekil",
+    "espanol": "Trabajo",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Tekipanoame",
+    "espanol": "Trabajador",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Inepo tekipanoabae",
+    "espanol": "Quiero trabajar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Toomi",
+    "espanol": "Dinero",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Kaa ne toomita jipue",
+    "espanol": "No tengo dinero",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Beje'e",
+    "espanol": "Pagar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "¿Jakiata beje'e?",
+    "espanol": "¿Cuánto cuesta?",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Jinu",
+    "espanol": "Comprar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Nenka",
+    "espanol": "Vender",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Nenkame",
+    "espanol": "Vendedor",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Ya'a",
+    "espanol": "Hacer",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Tu'ute",
+    "espanol": "Arreglar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Wasa",
+    "espanol": "Milpa",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Echa",
+    "espanol": "Sembrar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Chukta",
+    "espanol": "Cortar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Yo'owe",
+    "espanol": "Jefe / Anciano / Autoridad",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Kobanao",
+    "espanol": "Gobernador tradicional",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Maka",
+    "espanol": "Dar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Jiabijte",
+    "espanol": "Descansar",
+    "categoria": "Trabajo"
+  },
+  {
+    "yaqui": "Kari",
+    "espanol": "Casa",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Jo'a",
+    "espanol": "Hogar",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "In jo'apo",
+    "espanol": "En mi casa",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Pueta",
+    "espanol": "Puerta",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Puetata etapo",
+    "espanol": "Abre la puerta",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Puetata eta",
+    "espanol": "Cierra la puerta",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Kosiina",
+    "espanol": "Cocina",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ramaa",
+    "espanol": "Ramada",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Taji",
+    "espanol": "Fuego",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ba'a",
+    "espanol": "Agua",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ba'ata ne je'ebae",
+    "espanol": "Quiero tomar agua",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Bwa'ame",
+    "espanol": "Comida",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ji'ibwa",
+    "espanol": "Comer",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Je'e",
+    "espanol": "Beber",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "¿Empo beja ji'ibwak?",
+    "espanol": "¿Ya comiste?",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Bachi",
+    "espanol": "Maíz",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Abai",
+    "espanol": "Elote",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Tajkaim",
+    "espanol": "Tortillas",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Tajkai",
+    "espanol": "Tortilla",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Muunim",
+    "espanol": "Frijoles",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ko'okoi",
+    "espanol": "Chile",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ona",
+    "espanol": "Sal",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Kape",
+    "espanol": "Café",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Sakobai",
+    "espanol": "Sandía",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Naabo",
+    "espanol": "Nopal",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Kaba",
+    "espanol": "Huevo",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Wakabaki",
+    "espanol": "Cocido tradicional yaqui",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Soto'i",
+    "espanol": "Olla",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Kuta",
+    "espanol": "Madera",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Bocha",
+    "espanol": "Zapato",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Baksia",
+    "espanol": "Lavar",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Jichika",
+    "espanol": "Barrer",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Ubba",
+    "espanol": "Bañarse",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Koche",
+    "espanol": "Dormir",
+    "categoria": "Casa y Comida"
+  },
+  {
+    "yaqui": "Yoeme",
+    "espanol": "Persona",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Bato'ora",
+    "espanol": "Gente",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "O'ou",
+    "espanol": "Hombre",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Jamut",
+    "espanol": "Mujer",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Ili jamut",
+    "espanol": "Niña",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Wawai",
+    "espanol": "Pariente",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Yo'owam",
+    "espanol": "Padres / Mayores",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Achai",
+    "espanol": "Papá",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Japchi",
+    "espanol": "Papá (dicho por una mujer)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Aye",
+    "espanol": "Mamá",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Usi",
+    "espanol": "Niño / Hijo (de hombre)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Mara",
+    "espanol": "Hija (de hombre)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Asoa",
+    "espanol": "Hijo o hija (de mujer)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Ili usi",
+    "espanol": "Bebé",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Jubi",
+    "espanol": "Esposa",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Kuna",
+    "espanol": "Esposo",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Sai",
+    "espanol": "Hermano mayor (dicho por un hombre)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Saila",
+    "espanol": "Hermano menor (dicho por un hombre)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Abachi",
+    "espanol": "Hermano mayor (dicho por una mujer)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Ako",
+    "espanol": "Hermana mayor",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Wai",
+    "espanol": "Hermano menor (de mujer) / Hermana menor (de hombre)",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Asu",
+    "espanol": "Abuela materna",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Japa",
+    "espanol": "Abuelo materno",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Apa",
+    "espanol": "Abuelo paterno",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Amiiwo",
+    "espanol": "Amigo",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Jitebi",
+    "espanol": "Curandero",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Yori",
+    "espanol": "Persona no yaqui",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Inepo",
+    "espanol": "Yo",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Empo",
+    "espanol": "Tú",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Itepo",
+    "espanol": "Nosotros",
+    "categoria": "Familia y Personas"
+  },
+  {
+    "yaqui": "Bo'o",
+    "espanol": "Camino",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Pueplo",
+    "espanol": "Pueblo",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Teopo",
+    "espanol": "Iglesia",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Tienta",
+    "espanol": "Tienda",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "¿Jaksa empo weye?",
+    "espanol": "¿A dónde vas?",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "¿Jaksa ju tienta?",
+    "espanol": "¿Dónde está la tienda?",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Inepo tientau weye",
+    "espanol": "Voy a la tienda",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Weye",
+    "espanol": "Caminar",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Kate",
+    "espanol": "Caminar (plural)",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Inepo siime",
+    "espanol": "Ya me voy",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Itepo saka",
+    "espanol": "Ya nos vamos",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Yepsa",
+    "espanol": "Llegar",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Notte",
+    "espanol": "Regresar",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Bwite",
+    "espanol": "Correr",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Kaaro",
+    "espanol": "Carro",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Kaba'i",
+    "espanol": "Caballo",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Imi'i",
+    "espanol": "Aquí",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Ama",
+    "espanol": "Allá",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Naapo",
+    "espanol": "Cerca",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Mekka",
+    "espanol": "Lejos",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Batatana",
+    "espanol": "A la derecha",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Mikoitana",
+    "espanol": "A la izquierda",
+    "categoria": "En la Calle y Transporte"
+  },
+  {
+    "yaqui": "Ache",
+    "espanol": "Reír",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Bwana",
+    "espanol": "Llorar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Kaa bwana",
+    "espanol": "No llores",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Bicha",
+    "espanol": "Ver",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Ne bicha",
+    "espanol": "Mírame",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Jikkaja",
+    "espanol": "Escuchar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Nooka",
+    "espanol": "Hablar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Kaa noka",
+    "espanol": "Guarda silencio",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Chaae",
+    "espanol": "Gritar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Bwika",
+    "espanol": "Cantar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Yi'i",
+    "espanol": "Bailar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Mammate",
+    "espanol": "Tocar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Nu'e",
+    "espanol": "Agarrar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Kikte",
+    "espanol": "Pararse",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Chepte",
+    "espanol": "Brincar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Weche",
+    "espanol": "Caerse",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Ne'e",
+    "espanol": "Volar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Bajume",
+    "espanol": "Nadar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Ke'e",
+    "espanol": "Morder",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Muuke",
+    "espanol": "Morir",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Tiuwe",
+    "espanol": "Tener vergüenza",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Kaa tiuwe",
+    "espanol": "No tengas pena",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Tasse",
+    "espanol": "Toser",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Jattis",
+    "espanol": "Estornudar",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Ko'okoe",
+    "espanol": "Doler / Estar enfermo",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "In koba ko'okoe",
+    "espanol": "Me duele la cabeza",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Koba",
+    "espanol": "Cabeza",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Choonim",
+    "espanol": "Cabello",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Pusim",
+    "espanol": "Ojos",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Yeka",
+    "espanol": "Nariz",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Teni",
+    "espanol": "Boca",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Tami",
+    "espanol": "Diente",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Nakaim",
+    "espanol": "Orejas",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Kutanaa",
+    "espanol": "Cuello",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Mam",
+    "espanol": "Mano",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Mamam",
+    "espanol": "Manos",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Mampusiam",
+    "espanol": "Dedos de la mano",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Woki",
+    "espanol": "Pie",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Toma",
+    "espanol": "Barriga",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Joo'o",
+    "espanol": "Espalda",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Ojbo",
+    "espanol": "Sangre",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Ota",
+    "espanol": "Hueso",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Sutum",
+    "espanol": "Uña",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
+    "yaqui": "Jiapsi",
+    "espanol": "Corazón",
+    "categoria": "Gestos, Cuerpo y Expresiones"
+  },
+  {
     "yaqui": "Huya Ania",
+    "espanol": "Mundo del monte",
     "categoria": "Naturaleza"
   },
   {
-    "espanol": "Arbol",
     "yaqui": "Huya",
+    "espanol": "Árbol",
     "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Ta'a",
+    "espanol": "Sol",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Meecha",
+    "espanol": "Luna",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Choki",
+    "espanol": "Estrella",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Teeka",
+    "espanol": "Cielo",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Naamu",
+    "espanol": "Nube",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Yuku",
+    "espanol": "Lluvia",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Jeka",
+    "espanol": "Viento",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Batwe",
+    "espanol": "Río",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Jaki",
+    "espanol": "Arroyo",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Bawe",
+    "espanol": "Mar",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Bwia",
+    "espanol": "Tierra",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Kawi",
+    "espanol": "Montaña",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Teta",
+    "espanol": "Piedra",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "See'e",
+    "espanol": "Arena",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Sewa",
+    "espanol": "Flor",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Sawa",
+    "espanol": "Hoja",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Naawa",
+    "espanol": "Raíz",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Bachia",
+    "espanol": "Semilla",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Baaka",
+    "espanol": "Carrizo",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Ju'upa",
+    "espanol": "Mezquite",
+    "categoria": "Naturaleza"
+  },
+  {
+    "yaqui": "Maso",
+    "espanol": "Venado",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Wo'i",
+    "espanol": "Coyote",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Bakot",
+    "espanol": "Serpiente",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Wo'ochi",
+    "espanol": "Chapulín",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Chu'u",
+    "espanol": "Perro",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Miisi",
+    "espanol": "Gato",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Wikichi",
+    "espanol": "Pájaro",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Waakas",
+    "espanol": "Vaca",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Taabu",
+    "espanol": "Conejo",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Semaluluk",
+    "espanol": "Colibrí",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Muu'u",
+    "espanol": "Búho",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Kuchu",
+    "espanol": "Pez",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Bobok",
+    "espanol": "Sapo",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Komeela",
+    "espanol": "Abeja",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Esuuki",
+    "espanol": "Hormiga",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Machil",
+    "espanol": "Alacrán",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Teku",
+    "espanol": "Ardilla",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Tekoe",
+    "espanol": "Zopilote",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Totoi",
+    "espanol": "Gallina",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Ousei",
+    "espanol": "León",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Sochik",
+    "espanol": "Murciélago",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Taruk",
+    "espanol": "Correcaminos",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Poota",
+    "espanol": "Topo",
+    "categoria": "Animales"
+  },
+  {
+    "yaqui": "Seenu",
+    "espanol": "Uno",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Woi",
+    "espanol": "Dos",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Baji",
+    "espanol": "Tres",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Naiki",
+    "espanol": "Cuatro",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Mamni",
+    "espanol": "Cinco",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Busani",
+    "espanol": "Seis",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Wobbusani",
+    "espanol": "Siete",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Wojnaiki",
+    "espanol": "Ocho",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Batani",
+    "espanol": "Nueve",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Wojmamni",
+    "espanol": "Diez",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Takaa",
+    "espanol": "Veinte",
+    "categoria": "Números"
+  },
+  {
+    "yaqui": "Tosali",
+    "espanol": "Blanco",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Chukuli",
+    "espanol": "Negro",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Sikili",
+    "espanol": "Rojo",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Siali",
+    "espanol": "Verde",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Sawai",
+    "espanol": "Amarillo",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Teweka",
+    "espanol": "Azul",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Jusai",
+    "espanol": "Color café",
+    "categoria": "Colores"
+  },
+  {
+    "yaqui": "Che'a tu'i",
+    "espanol": "Mejor",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Tutu'uli",
+    "espanol": "Bonito",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Bwe'u",
+    "espanol": "Grande",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Ili",
+    "espanol": "Pequeño",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Tata",
+    "espanol": "Caliente",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Wakia",
+    "espanol": "Seco",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Bu'u",
+    "espanol": "Mucho",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Si'ime",
+    "espanol": "Todo",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Laauti",
+    "espanol": "Lento",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Machia",
+    "espanol": "Amanecer",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Tukaaria",
+    "espanol": "Noche",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Taewai",
+    "espanol": "Día",
+    "categoria": "Adjetivos y Tiempo"
+  },
+  {
+    "yaqui": "Jiak Batwe",
+    "espanol": "Río Yaqui",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Surem",
+    "espanol": "Antepasados",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Seewa Ania",
+    "espanol": "Mundo de la flor",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Yo Ania",
+    "espanol": "Mundo encantado",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Pajko'ola",
+    "espanol": "Danzante pascola",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Maaso Yi'i",
+    "espanol": "Danza del venado",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Konti",
+    "espanol": "Procesión",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Ko'okoim",
+    "espanol": "Cócorit",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Bajkom",
+    "espanol": "Bácum",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Torim",
+    "espanol": "Tórim",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Bikam",
+    "espanol": "Vícam",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Potam",
+    "espanol": "Pótam",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Raum",
+    "espanol": "Ráhum",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Wiibisim",
+    "espanol": "Huírivis",
+    "categoria": "Cultura y 8 Pueblos"
+  },
+  {
+    "yaqui": "Beene",
+    "espanol": "Belem",
+    "categoria": "Cultura y 8 Pueblos"
   }
 ]
