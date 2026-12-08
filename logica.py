@@ -1,70 +1,114 @@
-import json
-from pathlib import Path
-import unicodedata
 import difflib
+import json
+import os
+import unicodedata
 
-def cargar_datos(nombre_archivo):
-    with open(Path(__file__).parent /"data" / nombre_archivo, "r", encoding="utf-8") as archivo:
-        datos = json.load(archivo)
-    return datos
 
 def normalizar_texto(texto):
-    texto = texto.replace("’", "'")  
-    texto = texto.replace("‘", "'")
-    texto = texto.replace("?", "")   
-    texto = texto.replace("¡", "")
-    texto = texto.replace("!", "")
-    texto = texto.replace(".", "")
+    if not isinstance(texto, str):
+        return ""
+    texto = texto.lower().strip()
+    texto = texto.replace("’", "'").replace("‘", "'")
+    texto = "".join(
+        c for c in unicodedata.normalize("NFD", texto)
+        if unicodedata.category(c) != "Mn"
+    )
+    for signo in (",", ".", "¿", "?", "¡", "!"):
+        texto = texto.replace(signo, "")
+    return " ".join(texto.split())
 
-    texto = unicodedata.normalize("NFKD", texto)
-    texto = texto.encode("ASCII", "ignore").decode("utf-8")
-    return texto.lower().strip()
 
-def buscar_traduccion(diccionario, texto_usuario):
-    limpiar_texto_usuario = normalizar_texto(texto_usuario)
-    resultados = []
+def cargar_datos(ruta="data/diccionario.json"):
+    ruta_real = ruta
+    if not os.path.exists(ruta_real):
+        alternativa = "diccionario.json" if ruta != "diccionario.json" else "data/diccionario.json"
+        if os.path.exists(alternativa):
+            ruta_real = alternativa
+        else:
+            print(f"[AVISO] No se encontró el archivo de diccionario en '{ruta}'.")
+            return []
+
+    with open(ruta_real, "r", encoding="utf-8") as archivo:
+        crudo = json.load(archivo)
+
+    validos = []
+    vistos_espanol = {}
+    vistos_yaqui = {}
+
+    for indice, entrada in enumerate(crudo, start=1):
+        if not isinstance(entrada, dict):
+            print(f"[AVISO JSON] Entrada #{indice} ignorada: no es un objeto válido.")
+            continue
+
+        llaves_faltantes = [k for k in ("yaqui", "espanol", "categoria") if k not in entrada or not str(entrada[k]).strip()]
+        if llaves_faltantes:
+            print(f"[AVISO JSON] Entrada #{indice} saltada por faltar llaves {llaves_faltantes}: {entrada}")
+            continue
+
+        esp_norm = normalizar_texto(entrada["espanol"])
+        yaq_norm = normalizar_texto(entrada["yaqui"])
+
+        if esp_norm in vistos_espanol:
+            print(f"[DUPLICADO JSON] Español repetido en entrada #{indice}: '{entrada['espanol']}' (ya estaba en #{vistos_espanol[esp_norm]}).")
+        else:
+            vistos_espanol[esp_norm] = indice
+
+        if yaq_norm in vistos_yaqui:
+            print(f"[DUPLICADO JSON] Yaqui repetido en entrada #{indice}: '{entrada['yaqui']}' (ya estaba en #{vistos_yaqui[yaq_norm]}).")
+        else:
+            vistos_yaqui[yaq_norm] = indice
+
+        validos.append(entrada)
+
+    return validos
+
+
+def traducir(diccionario, texto, de="espanol", a="yaqui"):
+    limpio = normalizar_texto(texto)
+    if not limpio:
+        return None
 
     for entrada in diccionario:
-        if limpiar_texto_usuario == normalizar_texto(entrada.get("yaqui")):
-            resultados.append(entrada)
-        elif limpiar_texto_usuario == normalizar_texto(entrada.get("espanol")):
-            resultados.append(entrada)
-    return resultados
+        if normalizar_texto(entrada.get(de, "")) == limpio:
+            return entrada.get(a, "")
+    return None
 
-def buscar_sugerencias(diccionario, texto_usuario, n=3, cutoff=0.6):
-    limpiar_texto_usuario = normalizar_texto(texto_usuario)
-    mapa = {}
 
-    for entrada in diccionario:
-        mapa[normalizar_texto(entrada.get("yaqui"))] = entrada.get("yaqui")
-        mapa[normalizar_texto(entrada.get("espanol"))] = entrada.get("espanol")
+def buscar_palabra(diccionario, texto):
+    limpio = normalizar_texto(texto)
+    if not limpio:
+        return {"encontrado": False, "resultados": [], "sugerencias": []}
 
-    parecidas = difflib.get_close_matches(limpiar_texto_usuario, mapa.keys(), n=n, cutoff=cutoff)
-    return [mapa[palabra] for palabra in parecidas]
-
-def buscar_palabra(diccionario, texto_usuario):
-    resultados = buscar_traduccion(diccionario, texto_usuario)
+    resultados = [
+        entrada for entrada in diccionario
+        if limpio in normalizar_texto(entrada["espanol"])
+        or limpio in normalizar_texto(entrada["yaqui"])
+    ]
 
     if resultados:
         return {"encontrado": True, "resultados": resultados, "sugerencias": []}
-    else:
-        sugerencias = buscar_sugerencias(diccionario, texto_usuario)
-        return {"encontrado": False, "resultados": [], "sugerencias": sugerencias}
+
+    vocabulario = [entrada["espanol"] for entrada in diccionario] + [entrada["yaqui"] for entrada in diccionario]
+    mapa_normalizado = {normalizar_texto(palabra): palabra for palabra in vocabulario}
+    coincidencias = difflib.get_close_matches(limpio, mapa_normalizado.keys(), n=3, cutoff=0.6)
+    sugerencias = [mapa_normalizado[c] for c in coincidencias]
+
+    return {"encontrado": False, "resultados": [], "sugerencias": sugerencias}
+
 
 def listar_categorias(diccionario):
-    categorias = set()
-    
-    for entrada in diccionario:
-        categorias.add(entrada.get("categoria", "Sin categoría"))
+    categorias = {entrada["categoria"].strip() for entrada in diccionario if entrada.get("categoria")}
     return sorted(categorias)
 
+
 def filtrar_por_categoria(diccionario, categoria):
-    filtradas = [entrada for entrada in diccionario if entrada.get("categoria") == categoria]
-    return filtradas
+    if not categoria or categoria == "Todas":
+        return list(diccionario)
+    return [entrada for entrada in diccionario if entrada["categoria"].strip() == categoria.strip()]
 
 
 if __name__ == "__main__":
-    datos = cargar_datos("diccionario.json")
-    print(listar_categorias(datos))
-    print(filtrar_por_categoria(datos, "Naturaleza"))
-    print(buscar_palabra(datos, "jewii"))
+    datos_prueba = cargar_datos("data/diccionario.json")
+    print(f"Entradas cargadas: {len(datos_prueba)}")
+    print("Español -> Yaqui ('hola'):", traducir(datos_prueba, "hola"))
+    print("Yaqui -> Español ('Lios em chania'):", traducir(datos_prueba, "Lios em chania", "yaqui", "espanol"))
